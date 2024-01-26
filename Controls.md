@@ -1,0 +1,1 @@
+The controls for this mod will be the same as [the VR mod controls](https://github.com/Feen801/VSVRMod2/wiki/Controls/e3cc2dd4edbeb0ef55cb2345e2d9b684eecfa64d), but only the gamepad columns are relevant and camera controls are not used.
