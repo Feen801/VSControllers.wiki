@@ -1,3 +1,5 @@
+Common issues with solutions will be placed here.
+
 ### Gamepad doesn't work
 * Ensure you are using the correct buttons with https://hardwaretester.com/gamepad
 * Turn on the gamepad before booting the game
